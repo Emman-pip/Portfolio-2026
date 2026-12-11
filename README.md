@@ -4,6 +4,8 @@ A personal developer portfolio for **Emmanuel P. Parreno**, an Information Techn
 student majoring in Networking Technology at Batangas State University. The site focuses
 on local-first software, networking, security, and competitive programming.
 
+**Live site:** <https://emman-pip.github.io/Portfolio-2026/>
+
 Built with plain **HTML, CSS, and JavaScript** — no framework, no build step, no
 dependencies to install.
 
@@ -14,7 +16,7 @@ dependencies to install.
 - Editorial visual language inspired by [La Playa Studio](https://www.laplaya.studio/):
   sand paper background, coral display type, dashed rules, and dense typographic grids.
 - Typographic project covers instead of screenshots for now.
-- Fully static, ready for GitHub Pages.
+- Fully static and deployed on GitHub Pages.
 
 ## Tech stack
 
@@ -82,7 +84,7 @@ to `132px` on wide screens. The full extraction and rationale live in
 - Reveal animations respect `prefers-reduced-motion`.
 - Without JavaScript, content stays visible and the mobile navigation renders statically.
 
-## Before deploying
+## Remaining placeholders
 
 These items are intentionally placeholders:
 
@@ -91,14 +93,17 @@ These items are intentionally placeholders:
 - Project cover screenshots, if the typographic covers should be replaced.
 - Open Graph image and final social metadata.
 
-## Deploying to GitHub Pages
+## Deployment
 
-1. Create a GitHub repository and push `main`.
-2. In **Settings → Pages**, choose **Deploy from a branch**.
-3. Select branch `main` and folder `/ (root)`, then save.
-4. The site will be available at `https://<username>.github.io/<repository>/`.
+The site is live at <https://emman-pip.github.io/Portfolio-2026/>.
 
-All asset paths are relative, so the site works from a repository subpath as well as a
+It is published with GitHub Pages from branch `main`, folder `/ (root)`:
+
+1. In **Settings → Pages**, choose **Deploy from a branch**.
+2. Select branch `main` and folder `/ (root)`.
+3. Push to `main` to publish updates.
+
+All asset paths are relative, so the site works from the repository subpath as well as a
 custom domain.
 
 ## Credits
